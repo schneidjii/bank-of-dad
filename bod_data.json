@@ -2634,6 +2634,14 @@
       "amount": -1,
       "date": "2026-11-22",
       "createdAt": "2026-11-22T22:53:28.023Z"
+    },
+    {
+      "id": 1797683942348.733,
+      "kid": "Kenleigh",
+      "desc": "Tooth",
+      "amount": 2,
+      "date": "2026-12-19",
+      "createdAt": "2026-12-19T12:39:02.348Z"
     }
   ],
   "log": [
@@ -9890,7 +9898,16 @@
       "amount": -1,
       "txDate": "2026-11-22",
       "extra": ""
+    },
+    {
+      "ts": "2026-12-19T12:39:02.348Z",
+      "action": "CREATE",
+      "kid": "Kenleigh",
+      "desc": "Tooth",
+      "amount": 2,
+      "txDate": "2026-12-19",
+      "extra": ""
     }
   ],
-  "savedAt": "2026-11-22T22:53:28.026Z"
+  "savedAt": "2026-12-19T12:39:02.351Z"
 }
